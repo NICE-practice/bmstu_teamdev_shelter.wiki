@@ -6,3 +6,10 @@
 
 
 ### [Анализ рисков](https://github.com/NICE-practice/bmstu_krysinyi_priut/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D0%B2)
+
+
+
+***
+
+
+### [Макет Figma](https://www.figma.com/file/env4rUdFKWefYeNJQNNURW/Untitled?node-id=3%3A15)
